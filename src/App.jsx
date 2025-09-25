@@ -10,8 +10,8 @@ function App() {
             <span className="block george-yachts text-2xl">GEORGE YACHTS</span>
             <span className="block the text-xs">YACHT BROKERAGE</span>
           </div>
-          <p className="text-white">Luxury Yacht Charters & Sales</p>
-          <p className="text-white text-center">
+          <p className="text-white py-4">Luxury Yacht Charters & Sales</p>
+          <p className="text-white text-center max-w-sm mx-auto">
             Our website is currently under update - we are enhancing your
             experience and elevating our digital presence. Based in Greece,
             George Yachts serves discerning clients with discretion,
@@ -30,7 +30,7 @@ function App() {
               george@georgeyachts.com
             </p>
           </div>
-          <p className="text-white text-center italic pt-8">
+          <p className="text-white text-center italic pt-8 max-w-sm mx-auto">
             George Yachts where luxury meets trust and “filotimon”, across
             Greece and the Mediterranean.
           </p>
