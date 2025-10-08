@@ -49,7 +49,7 @@ const ContactFormSection = () => {
 
     // ACTION REQUIRED: REPLACE THIS URL with the HTTPS Trigger URL from your deployed Cloud Run service!
     const CLOUD_FUNCTION_URL =
-      "Yhttps://contact-form-handler-719335947565.europe-west1.run.app";
+      "https://contact-form-handler-719335947565.europe-west1.run.app";
 
     try {
       const response = await fetch(CLOUD_FUNCTION_URL, {
@@ -193,7 +193,7 @@ const ContactFormSection = () => {
             {/* Submit Button */}
             <button
               type="submit"
-              className="w-full flex justify-center py-3 px-4 border border-transparent rounded-full shadow-md text-base font-medium text-white bg-black hover:bg-white hover:text-[#02132d] transition duration-300 active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-offset-2 "
+              className="w-full flex justify-center cursor-pointer py-3 px-4 border border-transparent rounded-full shadow-md text-base font-medium text-white bg-black hover:bg-white hover:text-[#02132d] transition duration-300 active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-offset-2 "
               disabled={status === "Submitting..."}
             >
               Send Inquiry
