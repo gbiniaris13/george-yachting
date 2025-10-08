@@ -49,8 +49,7 @@ const ContactFormSection = () => {
 
     // ACTION REQUIRED: REPLACE THIS URL with the HTTPS Trigger URL from your deployed Cloud Run service!
     const CLOUD_FUNCTION_URL =
-      "https://contact-form-handler-719335947565.europe-west1.run.app";
-
+      "https://contact-719335947565.europe-west1.run.app";
     try {
       const response = await fetch(CLOUD_FUNCTION_URL, {
         method: "POST",
